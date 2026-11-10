@@ -1,5 +1,8 @@
 # Bands Swap
 
+> [!IMPORTANT]
+> **Use [duo-bands](https://github.com/flipphoneguy/duo-bands) instead.** It's one modem firmware with both the EU and the US LTE bands, for the Qin F21 Pro (before v3) and the Tiq M5, so there's nothing to swap anymore. For the F21 there's an app that installs it in one tap, keeps your IMEI, Bluetooth and Wi-Fi addresses, and turns on VoLTE for Israeli networks. This app still works, but there's not much reason to use it now. The live-flash method documented here is what the duo-bands app uses to write the partitions.
+
 One-tap on-device band swap (US ↔ stock) for the rooted DuoQin F21 Pro (pre-v3, MT6761) and the TIQ Mini M5. No fastboot, no recovery, no host PC, no per-power-cycle limit. Backs up the live region before flashing the target region, then sysrq-reboots the device with the new bands live.
 
 ## Compatibility
